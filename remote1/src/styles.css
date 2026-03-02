@@ -1,0 +1,80 @@
+.remote1-app {
+    padding: 20px;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.app-icon {
+    font-size: 2rem;
+}
+
+.app-header h2 {
+    color: #3498db;
+    margin: 0;
+}
+
+.app-content p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.counter-section {
+    background: linear-gradient(135deg, #e8f4fc 0%, #d4e9f7 100%);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.counter-section h3 {
+    color: #2980b9;
+    margin-bottom: 15px;
+}
+
+.counter-display {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.count {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.counter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.info-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info-section h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.info-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-section li {
+    padding: 5px 0;
+    color: #666;
+}
+
+.info-section li::before {
+    content: "•";
+    color: #3498db;
+    margin-right: 10px;
+}
